@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="content-body">
+    <div class="container">
+        {% include "main/right/dashboard.html" %}
+        {% include "main/right/totalcalculation.html" %}
+        <div class="row">
+            {% include "main/right/balacetrends.html" %}
+            {% include "main/right/monthlyexpense.html" %}
+            {% include "main/right/monthlybudgets.html" %}
+            {% include "main/right/incomevexpense.html" %}
+            {% include "main/right/weeklyexpense.html" %}
+            {% include "main/right/paymentshistory.html" %}
+            {% include "main/right/savinggoals.html" %}
+            {% include "main/right/transactionshistory.html" %}
+        </div>
+    </div>
+</div>
+{% endblock content %}

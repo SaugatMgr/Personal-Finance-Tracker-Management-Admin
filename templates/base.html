@@ -19,14 +19,15 @@
 </head>
 
 <body class="dashboard">
-    {% include 'navbar.html'%}
-     {% include 'sidebar.html'%}
-      {% comment %} {% include 'templates/home.html'%} {% endcomment %}
-    {% block content%}
-    {% include "home.html" %}
-    {%endblock%}
+    {% include 'header/navbar.html'%}
+    {% include 'main/left/sidebar.html'%}
+
+    {% block content %}
+
+    {% endblock content %}
+
    
-         {% include 'footer.html'%}
+    {% include 'footer/footer.html'%}
         
     <script src="{%static 'vendor/jquery/jquery.min.js'%}"></script>
     <script src="{%static 'vendor/bootstrap/js/bootstrap.bundle.min.js'%}"></script>
