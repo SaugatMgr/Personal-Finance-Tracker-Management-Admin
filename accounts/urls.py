@@ -4,7 +4,7 @@ from .import views
 
 urlpatterns = [
     path("register/", views.RegisterView.as_view(), name="register"),
-    path("", views.UserLoginView.as_view(), name="login"),
+    path("login/", views.UserLoginView.as_view(), name="login"),
     path("logout/", views.UserLogoutView.as_view(), name="logout"),
     path("password-reset/", views.UserPasswordResetView.as_view(), name="password_reset"),
     path("password-reset/done/", views.UserPasswordResetDoneView.as_view(), name="password_reset_done"),
