@@ -229,6 +229,19 @@ Sign Up
 
 
 
+{% if form.errors %}
+
+<div class="alert alert-danger">
+
+{{ form.errors }}
+
+</div>
+
+{% endif %}
+
+
+
+
 
 {% if error %}
 
@@ -332,13 +345,41 @@ Password
 
 <input 
 
-name="password"
+name="password1"
 
 type="password"
 
 class="form-control"
 
 placeholder="Enter password"
+
+required>
+
+
+</div>
+<!-- Confirm Password -->
+
+
+<div class="col-12 mb-3">
+
+
+<label class="form-label">
+
+Confirm Password
+
+</label>
+
+
+
+<input 
+
+name="password2"
+
+type="password"
+
+class="form-control"
+
+placeholder="Confirm password"
 
 required>
 
@@ -438,6 +479,7 @@ Sign Up
 
 
 </div>
+
 
 
 
