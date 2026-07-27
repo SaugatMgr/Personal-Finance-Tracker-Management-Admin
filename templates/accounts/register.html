@@ -1,0 +1,513 @@
+{% load static %}
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+
+    <title>Ekash : Register</title>
+
+
+    <!-- Favicon -->
+    <link rel="icon" 
+          type="image/png" 
+          sizes="16x16" 
+          href="{% static 'images/favicon.png' %}">
+
+
+    <!-- CSS -->
+    <link rel="stylesheet" 
+          href="{% static 'css/style.css' %}">
+
+
+    <link rel="stylesheet" 
+          href="{% static 'vendor/toastr/toastr.min.css' %}">
+
+
+</head>
+
+
+
+<body class="dashboard">
+
+
+
+<div id="preloader" class="preloader-wrapper">
+
+
+    <div class="loader">
+
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+
+    </div>
+
+
+</div>
+
+
+
+
+<div class="authincation">
+
+
+<div class="container">
+
+
+<div class="row justify-content-center align-items-center g-0">
+
+
+
+<div class="col-xl-8">
+
+
+
+<div class="row g-0">
+
+
+
+
+
+<!-- LEFT SIDE -->
+
+<div class="col-lg-6">
+
+
+<div class="welcome-content">
+
+
+<div class="welcome-title">
+
+
+<div class="mini-logo">
+
+
+<a href="{% url 'home' %}">
+
+
+<img 
+src="{% static 'images/logo-white.png' %}"
+alt="logo"
+width="30">
+
+
+</a>
+
+
+</div>
+
+
+
+<h3>
+Welcome to Ekash
+</h3>
+
+
+
+</div>
+
+
+
+
+
+<div class="privacy-social">
+
+
+<div class="privacy-link">
+
+
+<a href="#">
+Have an issue with 2-factor authentication?
+</a>
+
+
+<br>
+
+
+<a href="#">
+Privacy Policy
+</a>
+
+
+</div>
+
+
+
+
+
+<div class="intro-social">
+
+
+<ul>
+
+
+<li>
+<a href="#">
+<i class="fi fi-brands-facebook"></i>
+</a>
+</li>
+
+
+<li>
+<a href="#">
+<i class="fi fi-brands-twitter-alt"></i>
+</a>
+</li>
+
+
+<li>
+<a href="#">
+<i class="fi fi-brands-linkedin"></i>
+</a>
+</li>
+
+
+<li>
+<a href="#">
+<i class="fi fi-brands-pinterest"></i>
+</a>
+</li>
+
+
+</ul>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+<!-- REGISTER FORM -->
+
+
+<div class="col-lg-6">
+
+
+<div class="auth-form">
+
+
+<h4>
+Sign Up
+</h4>
+
+
+
+
+<form method="POST" 
+      action="{% url 'register' %}">
+
+
+{% csrf_token %}
+
+
+
+
+{% if error %}
+
+<div class="alert alert-danger">
+
+{{error}}
+
+</div>
+
+
+{% endif %}
+
+
+
+
+
+<div class="row">
+
+
+
+
+
+<!-- Username -->
+
+<div class="col-12 mb-3">
+
+
+<label class="form-label">
+
+Username
+
+</label>
+
+
+
+<input 
+
+name="username"
+
+type="text"
+
+class="form-control"
+
+placeholder="Enter username"
+
+required>
+
+
+</div>
+
+
+
+
+
+<!-- Email -->
+
+
+<div class="col-12 mb-3">
+
+
+<label class="form-label">
+
+Email
+
+</label>
+
+
+<input 
+
+name="email"
+
+type="email"
+
+class="form-control"
+
+placeholder="Enter email"
+
+required>
+
+
+</div>
+
+
+
+
+
+
+<!-- Password -->
+
+
+<div class="col-12 mb-3">
+
+
+<label class="form-label">
+
+Password
+
+</label>
+
+
+
+<input 
+
+name="password"
+
+type="password"
+
+class="form-control"
+
+placeholder="Enter password"
+
+required>
+
+
+</div>
+
+
+
+
+
+
+<!-- Terms -->
+
+<div class="col-12">
+
+
+<div class="form-check">
+
+
+<input 
+
+name="acceptTerms"
+
+type="checkbox"
+
+class="form-check-input"
+
+id="acceptTerms"
+
+required>
+
+
+
+<label 
+
+class="form-check-label"
+
+for="acceptTerms">
+
+
+I certify that I am 18 years of age or older,
+and agree to the
+
+
+<a href="#" class="text-primary">
+
+User Agreement
+
+</a>
+
+
+and
+
+
+<a href="#" class="text-primary">
+
+Privacy Policy
+
+</a>
+
+
+
+</label>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+</div>
+
+
+
+
+
+<div class="mt-3 d-grid gap-2">
+
+
+<button 
+
+type="submit"
+
+class="btn btn-primary text-white">
+
+
+Sign Up
+
+
+</button>
+
+
+
+</div>
+
+
+
+
+</form>
+
+
+
+
+
+<p class="mt-3 mb-0">
+
+
+Already have an account?
+
+
+<a class="text-primary"
+
+href="{% url 'login' %}">
+
+
+Sign In
+
+
+</a>
+
+
+</p>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+<script src="{% static 'vendor/jquery/jquery.min.js' %}">
+</script>
+
+
+<script src="{% static 'vendor/bootstrap/js/bootstrap.bundle.min.js' %}">
+</script>
+
+
+<script src="{% static 'js/scripts.js' %}">
+</script>
+
+
+
+</body>
+
+
+</html>
