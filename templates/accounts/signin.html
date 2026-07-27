@@ -176,11 +176,11 @@ Sign In
 
 
 
-{% if error %}
+{% if form.errors %}
 
 <div class="alert alert-danger">
 
-{{ error }}
+Invalid username or password.
 
 </div>
 
@@ -209,6 +209,7 @@ required>
 
 
 </div>
+
 
 
 
@@ -267,13 +268,9 @@ Remember me
 
 
 <div class="col-6 text-end">
-
-
-<a href="#">
-Forgot Password?
-</a>
-
-
+    <a href="{% url 'password_reset' %}">
+        Forgot Password?
+    </a>
 </div>
 
 
