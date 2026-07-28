@@ -82,8 +82,12 @@
                                         <div class="user">
                                             <span class="thumb"><img class="rounded-full" src="{%static 'images/avatar/3.jpg'%}" alt=""></span>
                                             <div class="user-info">
-                                                <h5>Hafsa Humaira</h5>
-                                                <span>hello@email.com</span>
+                                                {% if user.first_name %}
+                                                    <h5>{{ user.first_name }}</h5>
+                                                {% else %}
+                                                    <h5>{{ user.username }}</h5>
+                                                {% endif %}
+                                                <span>{{ user.email }}</span>
                                             </div>
                                         </div>
                                     </div>
@@ -112,3 +116,4 @@
         </div>
     </div>
 </div>
+
